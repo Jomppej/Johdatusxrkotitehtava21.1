@@ -1,0 +1,4 @@
+repository "Johdatusxrkotitehtava21.1/Johdatusxrkotitehtava21.1@5773857317850@cloud"
+  path "/"
+    br "/main"
+    co "/main"
